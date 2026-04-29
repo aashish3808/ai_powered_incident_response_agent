@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(python3 -c ' *)",
+      "Bash(pip3 install *)",
+      "Bash(kubectl apply *)",
+      "Bash(kubectl wait *)",
+      "Bash(curl -sf 'http://localhost:9090/api/v1/query?query=kube_pod_info{namespace=\"demo\"}')",
+      "Bash(curl -sf 'http://localhost:9090/-/ready')",
+      "Bash(curl -sf 'http://localhost:9090/api/v1/targets')",
+      "Bash(curl -sf 'http://localhost:9090/api/v1/query?query=kube_deployment_status_replicas_ready{namespace=\"demo\"}')",
+      "Bash(curl -v 'http://localhost:9090/api/v1/query?query=up')",
+      "Bash(curl -s --ipv4 'http://localhost:9090/api/v1/query?query=kube_deployment_status_replicas_ready{namespace=\"demo\"}')",
+      "Bash(curl -s --ipv4 --get http://localhost:9090/api/v1/query --data-urlencode 'query=kube_deployment_status_replicas_ready{namespace=\"demo\"}')",
+      "Bash(kubectl get *)",
+      "Bash(bash demo/inject_issue.sh crashloop)"
+    ]
+  }
+}
