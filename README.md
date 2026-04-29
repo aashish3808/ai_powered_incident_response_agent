@@ -20,7 +20,7 @@
 
 ```bash
 # 1. Clone and enter the project
-git clone <repo-url> ai_powered_incident_response_agent
+git clone https://github.com/sd031/ai_powered_incident_response_agent.git ai_powered_incident_response_agent
 cd ai_powered_incident_response_agent
 
 # 2. Create virtualenv and install dependencies
